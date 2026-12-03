@@ -45,17 +45,17 @@ Open, axial, and selective coding provide the procedural template for candidate 
 
 Verification distinguishes two signals. Satisfaction measures how well the response realizes a keypoint. Validity measures whether the keypoint is grounded, applicable, internally consistent, and decidable. Reliability accumulates validity evidence through
 
-\[
-s_i \leftarrow (1-\lambda)s_i + \lambda\zeta_i.
-\]
+$$
+s_i \leftarrow (1 - \lambda)s_i + \lambda \zeta_i
+$$
 
 For writer optimization, the reward aggregates satisfaction over validated keypoints:
 
-\[
-r(q,y)=
-\frac{\sum_{k_i\in\mathcal{K}^{\mathrm{val}}(q)}s_i\chi_i(y,q)}
-{\sum_{k_i\in\mathcal{K}^{\mathrm{val}}(q)}s_i}.
-\]
+$$
+r(q, y) =
+\frac{\sum_{k_i \in \mathcal{K}^{\mathrm{val}}(q)} s_i \chi_i(y, q)}
+{\sum_{k_i \in \mathcal{K}^{\mathrm{val}}(q)} s_i}
+$$
 
 A valid but unmet requirement therefore remains a corrective signal for the writer, while weakly grounded or ill-defined requirements can be revised or pruned.
 
