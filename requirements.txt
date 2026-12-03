@@ -1,0 +1,16 @@
+# Core closed-loop pipeline
+numpy
+openai>=1.0.0
+requests
+tqdm
+
+# Local BGE-M3 retrieval
+sentence-transformers
+torch
+
+# WritingBench evaluation and score aggregation
+jsonlines
+pandas
+openpyxl
+transformers
+vllm
